@@ -1,0 +1,9 @@
+[project]
+name = "chestxray-ai-lab"
+version = "0.1.0"
+description = "A progressive biomedical AI project for chest X-ray classification, explainability, detection, and segmentation."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+

@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+models/
+outputs/
+runs/
+*.pt
+*.pth
+*.ckpt
+.env
+*.msi
+*.zip
+*.log
