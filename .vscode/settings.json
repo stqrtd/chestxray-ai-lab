@@ -1,0 +1,8 @@
+{
+  "files.encoding": "utf8",
+  "files.autoGuessEncoding": true,
+  "editor.formatOnSave": true,
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv311\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "jupyter.askForKernelRestart": false
+}

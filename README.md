@@ -41,6 +41,9 @@ THE_work1/
     01_environment.md
     02_dataset_guide.md
     03_git_github_guide.md
+    04_learning_flow.md
+    05_environment_check_report.md
+    06_study_roadmap.md
   experiments/
     experiment_log_template.md
   scripts/
@@ -48,6 +51,10 @@ THE_work1/
   src/
     chestxray_ai/
       __init__.py
+  .vscode/
+    settings.json
+    extensions.json
+    tasks.json
 ```
 
 ## 第一天要做什么
@@ -71,4 +78,3 @@ python scripts/check_environment.py
 - 先小数据跑通，再换大数据。
 - 每次实验都要记录，不要只留一个最终结果。
 - README 要持续更新，因为它就是未来给导师、面试官和自己看的作品说明书。
-

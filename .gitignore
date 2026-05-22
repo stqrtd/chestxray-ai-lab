@@ -1,4 +1,6 @@
 .venv/
+.venv311/
+.venv313/
 venv/
 __pycache__/
 *.pyc
@@ -14,3 +16,4 @@ runs/
 *.msi
 *.zip
 *.log
+python-3.11.9-amd64.exe

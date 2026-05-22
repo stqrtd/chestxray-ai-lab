@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Check Environment",
+      "type": "shell",
+      "command": "${workspaceFolder}\\.venv311\\Scripts\\python.exe",
+      "args": [
+        "scripts/check_environment.py"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
